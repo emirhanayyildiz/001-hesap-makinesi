@@ -1,13 +1,18 @@
-# Hesap Makinesi
+# Python Desktop Calculator
 
-Dört işlem yapabilen pratik masaüstü hesap makinesi.
+A simple desktop calculator that performs the four basic arithmetic operations using Python's standard Tkinter GUI library.
 
-## Kurulum ve Çalıştırma
-Bu proje Python'ın standart `tkinter` kütüphanesini kullanır, ek kurulum gerektirmez.
+## Requirements
+
+- Python 3
+- Tkinter (included with many standard Python installations)
+
+## Run
 
 ```bash
 python 001_hesap_makinesi.py
 ```
 
-## Lisans
-Bu proje [MIT Lisansı](LICENSE) ile lisanslanmıştır.
+## License
+
+MIT. See [LICENSE](LICENSE).
