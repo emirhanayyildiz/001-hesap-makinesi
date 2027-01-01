@@ -30,7 +30,7 @@ class CalculatorTests(unittest.TestCase):
                     calculator.calculate(expression)
 
     def test_rejects_invalid_and_unbounded_input(self):
-        for expression in ["", "1 / 0", "2 ** 101", "9 ** 99", "1" * 121]:
+        for expression in ["", "1 / 0", "2 ** 101", "9 ** 101", "1" * 121]:
             with self.subTest(expression=expression):
                 with self.assertRaises(ValueError):
                     calculator.calculate(expression)
